@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - TummyJoy</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"> TummyJoy</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+      
+
+        <li class="nav-item"><a class="nav-link" href="card.html">Add to Cart</a></li>
+        <li class="nav-item"><a class="nav-link" href="order.html">Orders</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+      </ul>
+      <button class="btn btn-warning p-2 my-lg-0 my-2">Sign In</button>
+    </div>
+  </div>
+</nav>
+<br>
+<br>
+<br>
+<!--card-->
+ <main>
+        <h1 style="color:black;">Your Cart</h1>
+        <div class="cart-container">
+            <div class="cart-item">
+                <img src="chessy pizza.jpg" alt="Pizza">
+                <div class="item-details">
+                    <h3 style="color: black;" >Cheesy Pizza</h3>
+                    <p>Quantity: 1</p>
+                    <p>Price: ₹250</p>
+                </div>
+            </div>
+            <div class="cart-item">
+                <img src="spicybirany.webp" alt="Biryani">
+                <div class="item-details">
+                    <h3 style="color:black;">Spicy Biryani</h3>
+                    <p>Quantity: 2</p>
+                    <p>Price: ₹500</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-total">
+            <h3>Total: ₹750</h3>
+            <button style="background: green;"><a class="nav-link" href="order.html">Proceed to Checkout</a></button>
+        </div>
+    </main>
+
+    
+
+   <footer>
+    <div class="footer-content">
+        <p>&copy; 2025 TummyJoy. All rights reserved.</p>
+        
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
